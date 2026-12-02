@@ -1,11 +1,11 @@
 {
-  "version": "1.8.114",
-  "download_url": "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.114/huizao-1.8.114.zip",
+  "version": "1.8.115",
+  "download_url": "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.115/huizao-1.8.115.zip",
   "download_urls": [
-    "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.114/huizao-1.8.114.zip"
+    "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.115/huizao-1.8.115.zip"
   ],
-  "sha256": "D688412C1B66F0DC8B7DEF52CE962F766864A6227B15F400514D452EDD6170F6",
-  "size": 145531243,
-  "notes": "1.8.114 自由创作对齐原作：自动意图规划（分析模型判张数/是否按图拆份）、debug 只出计划、参考图 manifest、确认后 plan_json 生效；新增 19 项验收，总套件 33/33",
-  "published_at": "2026-12-02T11:31:07+08:00"
+  "sha256": "B0A04F8F2B08130F352207385A8624653046C56FBD43C5C7191BF37D05E4BE49",
+  "size": 145536571,
+  "notes": "1.8.115 自由创作审计：还原编辑只给 original_image_path 也能回读磁盘参考图；按图拆份确认时折叠重复提示词；任务结果补 plan_summary；anchor_index 边界据实更正（原作无锚点图能力）。新增 AUDIT-FREE-CREATE-1.8.115.md，验收 33/33。",
+  "published_at": "2026-12-02T13:14:07+08:00"
 }
