@@ -1,11 +1,11 @@
 {
-  "version": "1.8.120",
-  "download_url": "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.120/huizao-1.8.120.zip",
+  "version": "1.8.121",
+  "download_url": "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.121/huizao-1.8.121.zip",
   "download_urls": [
-    "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.120/huizao-1.8.120.zip"
+    "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.121/huizao-1.8.121.zip"
   ],
-  "sha256": "7360D70DF21255F50C745EBA910AC306342D043646DC39D577F1D9891F0A7758",
-  "size": 161835631,
+  "sha256": "CEBF3859F88AD5328287147ED53CC5EC4994F5E2B49ACB9765B829E4C5B364FF",
+  "size": 161846592,
   "notes": "",
-  "published_at": "2026-12-03T21:21:50+08:00"
+  "published_at": "2026-12-04T07:44:22+08:00"
 }
