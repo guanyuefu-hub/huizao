@@ -1,11 +1,11 @@
 {
-  "version": "1.8.116",
-  "download_url": "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.116/huizao-1.8.116.zip",
+  "version": "1.8.117",
+  "download_url": "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.117/huizao-1.8.117.zip",
   "download_urls": [
-    "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.116/huizao-1.8.116.zip"
+    "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.117/huizao-1.8.117.zip"
   ],
-  "sha256": "316DC71141ADF5F90E690F7C1CB47970FE5F75F1B140BFF5E64064B83CEDA8CD",
-  "size": 145536509,
-  "notes": "1.8.116 产物扩展名核查：新增 verify_image_ext（3 格式单测 + 实盘扫描 2687 张 0 错配），推翻 1.8.115 审计里「.png 装 JPEG」的误判（那是读图工具归一化副本的格式，不是落盘文件）；总闸门 34/34。",
-  "published_at": "2026-12-02T15:17:41+08:00"
+  "sha256": "DCD838BC96159305903E3814B27F6343D673C64B62377CFD32929F0DDD3164CD",
+  "size": 145541691,
+  "notes": "",
+  "published_at": "2026-12-03T08:40:52+08:00"
 }
