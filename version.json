@@ -1,14 +1,14 @@
 {
-  "version": "1.8.125",
-  "download_url": "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.125/huizao-1.8.125.zip",
+  "version": "1.8.126",
+  "download_url": "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.126/huizao-1.8.126.zip",
   "download_urls": [
-    "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.125/huizao-1.8.125.zip"
+    "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.126/huizao-1.8.126.zip"
   ],
-  "sha256": "033113B9E8F4721FBA446E55A2C1F21A8D8CE035E80F1C63E159A163C2480312",
-  "size": 161854165,
+  "sha256": "D04CF9BB48865FBFD8619826979D15603FC7612B453B5EF8B19A61BE93F96C70",
+  "size": 161854611,
   "notes": "",
-  "published_at": "2026-12-07T07:54:33+08:00",
-  "download_url_installer": "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.125/huizao-1.8.125-Setup.exe",
-  "installer_sha256": "E92D69F10C0FB9576D45B84DB1A75094931ACA1410FCB276B9BF972125854CD3",
-  "installer_size": 138352285
+  "published_at": "2026-12-07T09:49:45+08:00",
+  "download_url_installer": "https://github.com/guanyuefu-hub/huizao/releases/download/v1.8.126/huizao-1.8.126-Setup.exe",
+  "installer_sha256": "3EB066B055DBD7B2F81F74CFE49FD171770BB46965105A59C1DC18F24EEB740C",
+  "installer_size": 138356352
 }
